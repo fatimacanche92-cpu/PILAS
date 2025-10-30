@@ -9,6 +9,7 @@
 .buildlog/
 .history
 .svn/
+.svn/
 .swiftpm/
 migrate_working_dir/
 
@@ -22,6 +23,10 @@ migrate_working_dir/
 # VS Code which you may wish to be included in version control, so this line
 # is commented out by default.
 #.vscode/
+
+# Compressed files
+*.zip
+*.rar
 
 # Flutter/Dart/Pub related
 **/doc/api/
